@@ -1,0 +1,1 @@
+worker: python taskpay_bot_v2_corrigido.py
